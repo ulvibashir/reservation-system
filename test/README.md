@@ -4,6 +4,7 @@ This directory contains test scripts for the reservation system.
 
 ## Available Tests
 
+
 ### `test-booking.ts`
 Tests the core booking system functionality:
 - Time slot generation
